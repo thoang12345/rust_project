@@ -1,0 +1,14 @@
+[package]
+name = "rust_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[workspace]
+resolver = "3"
+members = [
+    "src/chapter_1/1_3_hello_cargo/hello_cargo",
+    "src/chapter_2/*",
+    "src/chapter_3/*",
+]

@@ -6,7 +6,7 @@ fn main() {
     let nth: i32 = loop {
         println!("Define nth Fibonacci number (must be an integer): ");
 
-        let mut nth = String::new();
+        let mut nth: String = String::new();
 
         io::stdin()
             .read_line(&mut nth)

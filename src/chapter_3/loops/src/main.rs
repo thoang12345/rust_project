@@ -4,10 +4,10 @@ fn main() {
     // label counts down from 10 to 9. The first break that doesn’t specify a label will exit the inner loop
     // only. The break 'counting_up; statement will exit the outer loop.
 
-    let mut count = 0;
+    let mut count: i32 = 0;
     'counting_up: loop {
         println!("count = {count}");
-        let mut remaining = 10;
+        let mut remaining: i32 = 10;
 
         loop {
             println!("remaining = {remaining}");
@@ -27,7 +27,7 @@ fn main() {
     // lift off example
 
     // while loop
-    let mut number = 3;
+    let mut number: i32 = 3;
 
     while number != 0 {
         println!("{number}!");
@@ -46,8 +46,8 @@ fn main() {
     // looping through a collection with for
 
     // while loop example
-    let a = [10, 20, 30, 40, 50];
-    let mut index = 0;
+    let a: [i32; 5] = [10, 20, 30, 40, 50];
+    let mut index: usize = 0;
 
     while index < 5 {
         println!("the value is: {}", a[index]);
@@ -56,7 +56,7 @@ fn main() {
     }
 
     // for loop example
-    let a = [10, 20, 30, 40, 50];
+    let a: [i32; 5] = [10, 20, 30, 40, 50];
 
     for element in a {
         println!("the value is: {element}");
