@@ -10,5 +10,5 @@ resolver = "3"
 members = [
     "src/chapter_1/1_3_hello_cargo/hello_cargo",
     "src/chapter_2/*",
-    "src/chapter_3/*",
+    "src/chapter_3/*", "src/chapter_4/ownership", "src/chapter_5/rectangles", "src/chapter_7/my_project", "src/rustlings",
 ]
